@@ -40,7 +40,7 @@ clones the attached `../savoir`. If that fails, tell the user and work under thi
 - Never rewrite commit authorship; keep the configured git identity.
 - Never commit a secret, token or credential: they live in the git-ignored `.envrc`.
 
-## CRITICAL: Which Keyboard Shortcuts Reach iOS
+## Which keyboard shortcuts reach iOS
 
 Key events DO reach iOS through mirroring. What decides the outcome is whether
 the focused iOS app implements that shortcut — not whether the keystroke arrives.
@@ -88,9 +88,9 @@ not been measured — if you depend on a shortcut there, test it first.
 
 ---
 
-## CRITICAL: MCP Restart After Code Changes
+## MCP restart after code changes
 
-After modifying any Swift source files, the running MCP server still uses the **old binary**. You MUST ask the user to run `/mcp` to restart the server before testing with MCP tools (`generate_skill`, `tap`, `describe_screen`, etc.). Without a restart, your code changes have no effect on MCP tool behavior.
+After modifying any Swift source files, the running MCP server still uses the **old binary**. Ask the user to run `/mcp` to restart the server before testing with MCP tools (`generate_skill`, `tap`, `describe_screen`, etc.). Without a restart, your code changes have no effect on MCP tool behavior.
 
 ---
 
@@ -257,7 +257,7 @@ When creating a new type or file, walk this checklist in order:
 
 - Never commit with `--no-verify`: the hooks are what enforce the commit format and the register gates.
 - We prefer simple, clean, maintainable solutions over clever or complex ones, even if the latter are more concise or performant. Readability and maintainability are primary concerns.
-- Make the smallest reasonable changes to get to the desired outcome. You MUST ask permission before reimplementing features or systems from scratch instead of updating the existing implementation.
+- Make the smallest reasonable changes to get to the desired outcome. Ask permission before reimplementing features or systems from scratch instead of updating the existing implementation.
 - When modifying code, match the style and formatting of surrounding code, even if it differs from standard style guides. Consistency within a file is more important than strict adherence to external standards.
 - NEVER make code changes that aren't directly related to the task you're currently assigned. If you notice something that should be fixed but is unrelated to your current task, document it in a new issue instead of fixing it immediately.
 - NEVER remove code comments unless you can prove that they are actively false. Comments are important documentation and should be preserved even if they seem redundant or unnecessary to you.
